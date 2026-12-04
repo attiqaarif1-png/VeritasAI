@@ -1,39 +1,31 @@
-# Veritas-AI
-
-An advanced Retrieval-Augmented Generation (RAG) system built to deliver accurate, context-grounded answers by combining semantic search with LLM-based generation.
+## Overview
+Veritas AI is an advanced Retrieval-Augmented Generation (RAG) system that provides accurate answers by retrieving relevant information from source documents and generating responses using a large language model.
 
 ## Features
-- Document ingestion and chunking pipeline
-- Vector embedding and semantic retrieval
-- LLM-powered answer generation grounded in retrieved context
-- [Add any other key features: e.g., reranking, citation support, chat interface]
+- Document-based question answering
+- Semantic search for relevant information
+- Retrieval-Augmented Generation (RAG)
+- Accurate and context-aware responses
+- Source document processing
+- User-friendly interface
 
-## Tech Stack
-- Frontend: [e.g., React + TypeScript + Vite]
-- Backend: [e.g., FastAPI / Node.js]
-- Vector Store: [e.g., FAISS / Pinecone / Supabase]
-- LLM Provider: [e.g., OpenAI / Groq / Anthropic]
+## Technologies Used
+- Python
+- Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- Semantic Search
+- Vector Database
+- Natural Language Processing
+## Setup Guide
 
-## Getting Started
+### Required Software
 
-### Prerequisites
-- Node.js (v18+)
-- npm
+- Node.js version 18 or above
+- npm package manager
 
-### Installation
+### Installation Steps
+
 ```bash
-git clone https://github.com/AreejAzhar31/Veritas-AI.git
+git clone https:https://github.com/attiqaarif1-png
 cd Veritas-AI
-npm install
-```
-
-### Running Locally
-```bash
-npm run dev
-```
-
-## Project Status
-🚧 In active development
-
-## Author
-Areej Azhar
+npm installRun the Projectbashnpm run dev
